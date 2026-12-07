@@ -2,7 +2,7 @@
 # Kotlin is the latest stable release line (pinned everywhere, including the wrapper-era plugins).
 
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 coroutines = "1.11.0"
 serializationJson = "1.13.0"
 detekt = "1.23.8"
