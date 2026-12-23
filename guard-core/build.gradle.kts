@@ -18,7 +18,13 @@ dependencies {
   implementation(libs.kotlinx.serialization.json)
   api(libs.lettuce.core)
   api(platform(libs.netty.bom))
-  constraints { api(libs.reactor.core) { because("Lettuce pulls in reactor-core 3.6, which has open advisories and no fixed release before 3.8.7") } }
+  constraints {
+    api(libs.reactor.core) {
+      because(
+          "Lettuce pulls in reactor-core 3.6, which has open advisories and no fixed release before 3.8.7",
+      )
+    }
+  }
   api(libs.maxmind.db)
   api(libs.slf4j.api)
 
