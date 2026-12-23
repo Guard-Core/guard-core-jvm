@@ -9,11 +9,12 @@ detekt = "1.23.8"
 spotless = "8.12.0"
 jmh = "0.7.4"
 lettuce = "6.9.0.RELEASE"
-netty = "4.2.21.Final"
+netty = "4.2.22.Final"
+reactor = "3.8.10"
 maxmindDb = "4.2.0"
 slf4j = "2.0.20"
-dokka = "2.3.0"
-jackson = "2.23.0"
+dokka = "2.3.1"
+jackson = "2.23.1"
 
 [libraries]
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
@@ -22,6 +23,7 @@ kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-c
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serializationJson" }
 lettuce-core = { module = "io.lettuce:lettuce-core", version.ref = "lettuce" }
 netty-bom = { module = "io.netty:netty-bom", version.ref = "netty" }
+reactor-core = { module = "io.projectreactor:reactor-core", version.ref = "reactor" }
 jackson-bom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson" }
 maxmind-db = { module = "com.maxmind.db:maxmind-db", version.ref = "maxmindDb" }
 slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
